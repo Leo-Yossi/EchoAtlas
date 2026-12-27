@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict')
+require('./core.js')
+const {source,index,parse}=global.echoCore
+const cues=parse('WEBVTT\n\n00:01.123 --> 00:04.000 align:start\n<i>Hello</i>\n你好\n\n2\n00:01:12,111 --> 00:01:16,222\nReally?\n\n00:30.000 --> 00:20.000\nbad')
+assert.deepEqual(cues,[{start:1.123,end:4,text:'Hello',zh:'你好'},{start:72.111,end:76.222,text:'Really?',zh:''}])
+assert.equal(index(cues,0),-1)
+assert.equal(index(cues,72.111),1)
+assert.equal(source('https://www.youtube.com/watch?v=a&t=3#test'),'https://www.youtube.com/watch?v=a')
+assert.equal(source('https://www.bilibili.com/video/BV1?p=2&token=abc'),'https://www.bilibili.com/video/BV1?p=2')
+assert.equal(global.echoCore.screenText('英语 点击 查看设置'),'')
+assert.equal(global.echoCore.screenText('English Click for settings'),'')
+assert.equal(global.echoCore.screenText('So in college,'),'So in college,')
+console.log('EchoAtlas extension core OK')

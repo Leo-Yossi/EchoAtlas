@@ -1,0 +1,13 @@
+{
+  "name": "echo-atlas",
+  "productName": "EchoAtlas",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.cjs tests/*.test.mjs && node extension/verify.cjs",
+    "start": "EchoAtlas.exe"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  }
+}

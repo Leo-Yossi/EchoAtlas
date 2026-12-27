@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><title>EchoAtlas</title>
+<style>
+body{width:260px;padding:16px;font:14px/1.6 system-ui;color:#16483d;background:#fbfaf5}
+h2{margin:0 0 8px}button,input{font:inherit;border:1px solid #ccd5cc;color:inherit;background:white;padding:9px;border-radius:9px;cursor:pointer}button:hover{opacity:.8}
+input{width:145px}#activate{background:#165746;color:white;width:100%;margin:12px 0}
+small{color:#617069}p{margin:5px 0}a{color:inherit}
+</style>
+<h2>EchoAtlas</h2>
+<small>请先启动电脑上的 EchoAtlas</small>
+<p id="state"></p>
+<form><input type="password" placeholder="输入桌面配对码" required autocomplete="off"><button>配对</button></form>
+<button id="activate">开启 / 收起网页精听</button>
+<small>先播放视频并开启英文字幕。保存、标难或同步会向本机发送来源及捕获字幕。读取进度时发送来源网址。</small>
+<script src="popup.js"></script></html>

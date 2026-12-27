@@ -1,0 +1,164 @@
+[
+  {
+    "title": "把周会提前半小时",
+    "scene": "职场",
+    "cues": [
+      {
+        "text": "Hey, do you have a minute?",
+        "zh": "嘿，你现在有空吗？",
+        "start": 0,
+        "end": 2.504126984126984
+      },
+      {
+        "text": "Sure. What's up?",
+        "zh": "有啊，怎么了？",
+        "start": 2.504126984126984,
+        "end": 5.5233560090702944
+      },
+      {
+        "text": "It turns out Leo has a client call at three.",
+        "zh": "原来利奥三点要跟客户通电话。",
+        "start": 5.5233560090702944,
+        "end": 8.712380952380952
+      },
+      {
+        "text": "Okay, can we move the meeting up to two thirty?",
+        "zh": "那我们能把会提前到两点半吗？",
+        "start": 8.712380952380952,
+        "end": 12.511337868480725
+      },
+      {
+        "text": "Let me check. I've got a training session until two.",
+        "zh": "我看看。我有个培训，要到两点才结束。",
+        "start": 12.511337868480725,
+        "end": 16.615192743764172
+      },
+      {
+        "text": "We can always push it back to tomorrow.",
+        "zh": "实在不行，我们也可以把会推到明天。",
+        "start": 16.615192743764172,
+        "end": 19.81410430839002
+      },
+      {
+        "text": "No, two thirty works for me. I'll send out a new invite.",
+        "zh": "不用，两点半我可以。我来重新发邀请。",
+        "start": 19.81410430839002,
+        "end": 24.543038548752836
+      },
+      {
+        "text": "Sounds good. Thanks for sorting that out.",
+        "zh": "好啊，谢谢你把这事安排好了。",
+        "start": 24.543038548752836,
+        "end": 28.75700680272109
+      }
+    ]
+  },
+  {
+    "title": "在车站找换乘路线",
+    "scene": "旅行",
+    "cues": [
+      {
+        "text": "Excuse me, is this the train to the airport?",
+        "zh": "打扰一下，这是去机场的车吗？",
+        "start": 0,
+        "end": 3.428888888888889
+      },
+      {
+        "text": "It usually is, but it turns out they're doing track work today.",
+        "zh": "平时是，不过今天刚好在修铁轨。",
+        "start": 3.428888888888889,
+        "end": 8.192471655328799
+      },
+      {
+        "text": "Oh, no. How do I get there, then?",
+        "zh": "糟了。那我怎么过去呢？",
+        "start": 8.192471655328799,
+        "end": 12.301541950113378
+      },
+      {
+        "text": "Take the blue line and get off at Central.",
+        "zh": "坐蓝线，在中央站下车。",
+        "start": 12.301541950113378,
+        "end": 15.520453514739229
+      },
+      {
+        "text": "Do I need to pick up another ticket?",
+        "zh": "我还得再买一张票吗？",
+        "start": 15.520453514739229,
+        "end": 18.04952380952381
+      },
+      {
+        "text": "Let me check. No, you can use the one you've got.",
+        "zh": "我看看。不用，用你手上那张就行。",
+        "start": 18.04952380952381,
+        "end": 22.8734693877551
+      },
+      {
+        "text": "Great. Is there a shuttle from Central?",
+        "zh": "太好了。中央站有接驳车吗？",
+        "start": 22.8734693877551,
+        "end": 26.42249433106576
+      },
+      {
+        "text": "Yeah, it picks you up right outside the main entrance.",
+        "zh": "有，就在正门外面接你。",
+        "start": 26.42249433106576,
+        "end": 30.56122448979592
+      }
+    ]
+  },
+  {
+    "title": "下班顺路买晚饭",
+    "scene": "日常",
+    "cues": [
+      {
+        "text": "Hey, I'm heading home. Do you need anything?",
+        "zh": "嗨，我准备回家了。有什么要带的吗？",
+        "start": 0,
+        "end": 4.093922902494331
+      },
+      {
+        "text": "Could you pick up some milk on your way back?",
+        "zh": "你回来路上能顺便买点牛奶吗？",
+        "start": 4.093922902494331,
+        "end": 7.3428571428571425
+      },
+      {
+        "text": "Sure. What are we doing for dinner?",
+        "zh": "行。咱们晚饭吃什么？",
+        "start": 7.3428571428571425,
+        "end": 10.687029478458049
+      },
+      {
+        "text": "I was going to make pasta, but it turns out we're out of tomatoes.",
+        "zh": "本来想煮意面，结果发现家里没番茄了。",
+        "start": 10.687029478458049,
+        "end": 15.715646258503401
+      },
+      {
+        "text": "We can always order in. How about Thai food?",
+        "zh": "咱们也可以点外卖。泰国菜怎么样？",
+        "start": 15.715646258503401,
+        "end": 19.549614512471656
+      },
+      {
+        "text": "Sounds good. Do they still deliver to our place?",
+        "zh": "好啊。他们现在还送到咱家吗？",
+        "start": 19.549614512471656,
+        "end": 24.118548752834467
+      },
+      {
+        "text": "Let me check. Actually, I can pick it up on the way.",
+        "zh": "我看看。其实我也可以顺路去取。",
+        "start": 24.118548752834467,
+        "end": 28.547482993197278
+      },
+      {
+        "text": "That works for me. I'll call them now.",
+        "zh": "行啊。我这就给他们打电话。",
+        "start": 28.547482993197278,
+        "end": 32.38643990929705
+      }
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+EchoAtlas.exe
+node_modules/
+*.sqlite*
+.env*
+*.log
+__pycache__/
+*.zip
+.vscode/

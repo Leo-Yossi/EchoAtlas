@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "EchoAtlas · 网页精听",
+  "version": "1.0.0",
+  "description": "点击开启网页视频字幕采集、语块收藏、盲听与单句回放，同步到本机 EchoAtlas。",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["http://127.0.0.1/*"],
+  "action": {"default_popup":"popup.html"},
+  "background": {"service_worker":"worker.js"}
+}
